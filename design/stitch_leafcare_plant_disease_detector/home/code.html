@@ -1,0 +1,265 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeafCare — Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#1B5E20',
+        'on-success': '#FFFFFF',
+        'success-container': '#DDF3DD',
+        'on-success-container': '#0B3B10',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF0D4',
+        'on-warning-container': '#5C3400',
+        'light-primary': '#00450D',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B5E20',
+        'light-on-primary-container': '#90D689',
+        'light-secondary': '#76593B',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED6B0',
+        'light-on-secondary-container': '#432B11',
+        'light-tertiary': '#6B1D3D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#883454',
+        'light-on-tertiary-container': '#FFAEC6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F1',
+        'light-on-background': '#1C1C17',
+        'light-surface': '#FDF9F1',
+        'light-surface-dim': '#DDDAD2',
+        'light-surface-bright': '#FDF9F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EB',
+        'light-surface-container': '#F1EDE6',
+        'light-surface-container-high': '#ECE8E0',
+        'light-surface-container-highest': '#E6E2DA',
+        'light-on-surface': '#1C1C17',
+        'light-surface-variant': '#DCE5D6',
+        'light-on-surface-variant': '#41493E',
+        'light-outline': '#586155',
+        'light-outline-variant': '#C0C9BB',
+        'light-inverse-surface': '#31302B',
+        'light-inverse-on-surface': '#F4F0E8',
+        'light-inverse-primary': '#91D78A',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Sans"', 'sans-serif'],
+        'headline': ['"Instrument Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col justify-between max-w-md mx-auto bg-light-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Header with Brand & Language Selector -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-11 h-11 rounded-md bg-light-primary flex items-center justify-center text-light-on-primary shrink-0">
+          <span class="material-symbols-outlined text-[26px]" aria-hidden="true">eco</span>
+        </div>
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">LeafCare</h1>
+      </div>
+
+      <!-- Language Selector (English / Hindi) -->
+      <div class="inline-flex items-center rounded-full bg-light-surface-container p-1 border border-light-outline-variant" role="group" aria-label="Language selector">
+        <button type="button" id="lang-en" onclick="setLang(&#39;en&#39;)" class="min-h-[48px] px-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change" aria-pressed="true">
+          <span data-design-text-token="label-md">English</span>
+        </button>
+        <button type="button" id="lang-hi" onclick="setLang(&#39;hi&#39;)" class="min-h-[48px] px-gutter-sm rounded-full text-light-on-surface font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container-high" aria-pressed="false">
+          <span data-design-text-token="label-md">हिन्दी</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-page-margin pb-32 flex flex-col gap-gutter-xl">
+
+      <!-- Tagline -->
+      <section class="pt-gutter-xs">
+        <p id="tagline-text" class="font-headline text-headline-md text-light-on-surface text-pretty" data-design-text-token="headline-md">
+          Check your plant&#39;s health in seconds
+        </p>
+      </section>
+
+      <!-- Primary & Secondary Scan Actions -->
+      <section class="flex flex-col gap-gutter-md">
+        <!-- Very Large Scan Leaf Camera Button -->
+        <a href="../scanning/Scanning.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="primary" class="w-full min-h-[152px] rounded-xl bg-light-primary text-light-on-primary p-gutter-lg flex flex-col items-center justify-center gap-gutter-sm transition-transform duration-state-change ease-state-change active:scale-[0.98] hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="w-16 h-16 rounded-full bg-light-primary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-[36px] text-light-on-primary" aria-hidden="true">photo_camera</span>
+          </span>
+          <span id="scan-btn-text" class="font-headline text-headline-lg" data-design-text-token="headline-lg">Scan leaf</span>
+        </a>
+
+        <!-- Secondary Upload Photo Button -->
+        <a href="../scanning/Scanning.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full min-h-[56px] rounded-lg bg-light-surface-container-lowest text-light-primary border-2 border-light-primary px-gutter-lg py-gutter-sm flex items-center justify-center gap-gutter-sm font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-variant focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined text-[24px]" aria-hidden="true">photo_library</span>
+          <span id="upload-btn-text" data-design-text-token="label-lg">Upload photo</span>
+        </a>
+      </section>
+
+      <!-- 3 Tips for a Good Photo -->
+      <section aria-labelledby="tips-heading" class="flex flex-col gap-gutter-md">
+        <h2 id="tips-heading" class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">
+          Tips for a clear photo
+        </h2>
+        <div class="grid grid-cols-3 gap-gutter-sm items-stretch">
+          <div class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col items-center text-center justify-center gap-gutter-sm min-h-[116px]">
+            <span class="w-11 h-11 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">eco</span>
+            </span>
+            <span id="tip-1" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Single leaf</span>
+          </div>
+
+          <div class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col items-center text-center justify-center gap-gutter-sm min-h-[116px]">
+            <span class="w-11 h-11 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">wb_sunny</span>
+            </span>
+            <span id="tip-2" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Good light</span>
+          </div>
+
+          <div class="h-full rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col items-center text-center justify-center gap-gutter-sm min-h-[116px]">
+            <span class="w-11 h-11 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center">
+              <span class="material-symbols-outlined text-[24px]" aria-hidden="true">center_focus_strong</span>
+            </span>
+            <span id="tip-3" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Close-up</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="Main navigation" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-light-surface-container-lowest border-t border-light-outline-variant px-gutter-md py-gutter-sm">
+      <div class="grid grid-cols-3 gap-gutter-xs">
+        <a href="../home/Home.html" aria-current="page" class="min-h-[64px] rounded-md bg-light-surface-variant text-light-primary flex flex-col items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs">
+          <span class="material-symbols-outlined text-[28px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Home</span>
+        </a>
+        <a href="../history/History.html" class="min-h-[64px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[28px]" aria-hidden="true">history</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">History</span>
+        </a>
+        <a href="../about/About.html" class="min-h-[64px] rounded-md text-light-on-surface-variant hover:bg-light-surface-container-low flex flex-col items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-xs transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[28px]" aria-hidden="true">info</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">About</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    const copy = {
+      en: {
+        tagline: "Check your plant's health in seconds",
+        scan: "Scan leaf",
+        upload: "Upload photo",
+        tipsHeading: "Tips for a clear photo",
+        tip1: "Single leaf",
+        tip2: "Good light",
+        tip3: "Close-up"
+      },
+      hi: {
+        tagline: "कुछ सेकंड में पौधे की सेहत जांचें",
+        scan: "पत्ती स्कैन करें",
+        upload: "फ़ोटो चुनें",
+        tipsHeading: "साफ़ फ़ोटो के लिए सुझाव",
+        tip1: "एक पत्ती",
+        tip2: "अच्छी रोशनी",
+        tip3: "पास से फ़ोटो"
+      }
+    };
+    function setLang(lang) {
+      const c = copy[lang] || copy.en;
+      document.getElementById('tagline-text').textContent = c.tagline;
+      document.getElementById('scan-btn-text').textContent = c.scan;
+      document.getElementById('upload-btn-text').textContent = c.upload;
+      document.getElementById('tips-heading').textContent = c.tipsHeading;
+      document.getElementById('tip-1').textContent = c.tip1;
+      document.getElementById('tip-2').textContent = c.tip2;
+      document.getElementById('tip-3').textContent = c.tip3;
+
+      const enBtn = document.getElementById('lang-en');
+      const hiBtn = document.getElementById('lang-hi');
+      if (lang === 'en') {
+        enBtn.className = "min-h-[48px] px-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change";
+        hiBtn.className = "min-h-[48px] px-gutter-sm rounded-full text-light-on-surface font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container-high";
+        enBtn.setAttribute('aria-pressed', 'true');
+        hiBtn.setAttribute('aria-pressed', 'false');
+      } else {
+        hiBtn.className = "min-h-[48px] px-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change";
+        enBtn.className = "min-h-[48px] px-gutter-sm rounded-full text-light-on-surface font-label text-label-md transition-colors duration-state-change hover:bg-light-surface-container-high";
+        hiBtn.setAttribute('aria-pressed', 'true');
+        enBtn.setAttribute('aria-pressed', 'false');
+      }
+    }
+  </script>
+
+
+</body></html>
